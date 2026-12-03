@@ -254,5 +254,13 @@
     "end_support": "2028-06-01",
     "begin_dev": null,
     "end_extended_support": null
+  },
+  "3.25": {
+    "distribution": "alpine",
+    "version": "3.25",
+    "begin_support": "2026-12-03",
+    "end_support": "2028-11-01",
+    "begin_dev": null,
+    "end_extended_support": null
   }
 }
